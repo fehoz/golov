@@ -1,0 +1,4 @@
+[project]
+name = "golov"
+version = "0.1.0"
+description = "golov: compact git utility for reflog span (python)"
